@@ -1,0 +1,45 @@
+
+ 
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="brand">Weather Report</div>
+    <div class="search">
+        <input id="cityInput" placeholder="Search city">
+        <button onclick="searchCity()">Search</button>
+    </div>
+</header>
+<section class="history-panel">
+    <span class="history-title">Recent Searches</span>
+    <div id="historyList" class="history-list"></div>
+</section>
+
+
+<main class="container">
+
+    <section class="panel">
+        <h2 class="panel-title">Current Conditions</h2>
+        <div id="currentWeather" class="current-row"></div>
+    </section>
+
+    <section class="panel">
+        <h2 class="panel-title">Global City Temperatures</h2>
+        <div id="cityGrid" class="city-grid"></div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    © 2026 Weather Report 
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
